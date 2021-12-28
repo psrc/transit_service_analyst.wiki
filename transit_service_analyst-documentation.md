@@ -1,5 +1,7 @@
 # Overview
-transit_service_analyst is a python library that provides access to GTFS files as Pandas DataFrames, as well as several functions that should help bootstrap a wide array of service related analysis. 
+transit_service_analyst is a python library that provides access to GTFS files as Pandas DataFrames, as well as several functions that should help bootstrap a wide array of service related analysis.   
+
+The GTFS specification does not have an explicit way to identify unique service by route. The transit_service_analyst package handles this by finding all unique stop sequences by route and labels each using the first trip_id with the unique sequence as a representative trip_id. This relationship is mainatined using a dictionary structure, which can be be accessed using the For each representative trip_id (key), a list of other trips (values) with the same stop sequence is available using the    
 ## Installation
 Enter the following in a command prompt:  
 `pip install -i https://test.pypi.org/simple/ transit-service-analyst==0.1.0`  
