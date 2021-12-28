@@ -25,16 +25,15 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 * `<end_minute>` Integer. The last minute for which service will be represented. Note- many transit agencies schedule trips after midnight as occuring on the following day. For example, a trip leaving at 1:00 AM will have a departure time of 25:00:00. 
 
 **Tool Properties & Methods**   
-* `calendar` - GTFS calendar.txt as a Pandas Data Frame. 
-* `routes` - GTFS routes.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included. 
-* `shapes` - GTFS shapes.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
-* `stop_times` - GTFS stop_times.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
-* `stops` - GTFS stops.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
-* `trips` - GTFS trips.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
+* `calendar` - GTFS calendar.txt as a Pandas DataFrame. 
+* `routes` - GTFS routes.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included. 
+* `shapes` - GTFS shapes.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
+* `stop_times` - GTFS stop_times.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
+* `stops` - GTFS stops.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
+* `trips` - GTFS trips.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
 * `service_ids` - A list containing each service_id specific to service date, start_time & end_time.
 * `schedule_pattern_df` - A Pandas Data Frame containing a record for each unique rep_trip_id. Other columns are route_id, orig_trip_id, & shape_id.  
-
-
+* `get_routes_gdf()` - Returns a Geopandas Pandas GeoDataFrame containing a record for each unique rep_trip_id. The geometry is from the shape_id used for this trip. Other columns are route_id, orig_trip_id, & shape_id. 
 
 Example:  
 `service_tool = tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)`
