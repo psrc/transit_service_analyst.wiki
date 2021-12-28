@@ -1,5 +1,5 @@
 # Overview
-transit_service_analyst is a python library that provides access to GTFS files as Pandas DataFrames, as well as several functions that should help bootstrap a wide array of service related analysis.   
+transit_service_analyst is a python library that provides access to GTFS files for a specific date and time window as Pandas DataFrames, as well as several functions that should help bootstrap a wide array of service related analysis.   
 
 The GTFS specification does not have an explicit way to identify unique service by route. The transit_service_analyst package handles this by finding all unique stop sequences by route and labels each using the first trip_id encountered (by route) with a unique sequence as a representative trip_id called rep_trip_id. Therefore, transit_service_analyst, will often represent service at disaggregate level that is based on rep_trip_id. If each route contains the same service pattern (stop sequence) for each route, then each route will have just one representative trip (rep_trip_id). If each route has an inbound and an outbound then each route will have two representative trip ids. However, some routes will have more than two. For example, routes that have both local and express or include skip stop patterns. Since both route_id and direction_id are always maintained in functions that return dataframes with rep_trip_id as the unique identifier, it is straightforward to aggregate up by route.    
 
@@ -25,7 +25,12 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 * `<end_minute>` Integer. The last minute for which service will be represented. Note- many transit agencies schedule trips after midnight as occuring on the following day. For example, a trip leaving at 1:00 AM will have a departure time of 25:00:00. 
 
 **Tool Properties & Methods**   
-* `stops' - GTFS stops as a Pandas Data Frame.    
+* `calendar` - GTFS calendar.txt as a Pandas Data Frame. 
+* `routes` - GTFS routes.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included. 
+* `shapes` - GTFS shapes.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
+* `stop_times` - GTFS stop_times.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
+* `stops` - GTFS stops.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
+* `trips` - GTFS trips.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
 
 
 Example:  
