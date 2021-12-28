@@ -12,7 +12,7 @@ https://test.pypi.org/project/transit-service-analyst/0.1.0/
 **Import:**   
 `import transit_service_analyst as tsa`  
 
-Tool Access:   
+**Tool Access**:   
 The entry point to the transit_service_analyst library is through the load_gtfs command:    
 `tsa.load_gtfs(<gtfs_dir>, <service_date>, <start_minute>, <end_minute>)`     
       
@@ -23,6 +23,10 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 * `<start_minute>` Integer. The first minute of the first hour for which service will be represented.    
 
 * `<end_minute>` Integer. The last minute for which service will be represented. Note- many transit agencies schedule trips after midnight as occuring on the following day. For example, a trip leaving at 1:00 AM will have a departure time of 25:00:00. 
+
+**Tool Properties & Methods**   
+* `stops' - GTFS stops as a Pandas Data Frame.    
+
 
 Example:  
 `service_tool = tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)`
