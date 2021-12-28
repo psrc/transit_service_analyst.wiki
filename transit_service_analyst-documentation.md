@@ -1,7 +1,8 @@
 # Overview
 transit_service_analyst is a python library that provides access to GTFS files as Pandas DataFrames, as well as several functions that should help bootstrap a wide array of service related analysis.   
 
-The GTFS specification does not have an explicit way to identify unique service by route. The transit_service_analyst package handles this by finding all unique stop sequences by route and labels each using the first trip_id with the unique sequence as a representative trip_id. This relationship is mainatined using a dictionary structure, which can be be accessed using the For each representative trip_id (key), a list of other trips (values) with the same stop sequence is available using the    
+The GTFS specification does not have an explicit way to identify unique service by route. The transit_service_analyst package handles this by finding all unique stop sequences by route and labels each using the first trip_id encountered (by route) with a unique sequence as a representative trip_id called rep_trip_id. Therefore, transit_service_analyst, will often represent service at disaggregate level that is based on rep_trip_id. If each route contains the same service pattern (stop sequence) for each route, then each route will have just one representative trip (rep_trip_id). If each route has an inbound and an outbound then each route will have two representative trip ids. Some routes will, however, have more than two. For example routes that have both local and express or skip stop patterns. Since both route_id and direction_id are always maintained in functions that return dataframes with rep_trip_id as the unique identifier, it is straightforward to aggregate up by route.    
+
 ## Installation
 Enter the following in a command prompt:  
 `pip install -i https://test.pypi.org/simple/ transit-service-analyst==0.1.0`  
