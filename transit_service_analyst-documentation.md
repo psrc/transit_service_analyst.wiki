@@ -31,6 +31,8 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 * `stop_times` - GTFS stop_times.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
 * `stops` - GTFS stops.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
 * `trips` - GTFS trips.txt as a Pandas Data Frame. Only records specific to service date, start_time & end_time included.
+* `service_ids` - A list containing each service_id specific to service date, start_time & end_time.
+
 
 
 Example:  
