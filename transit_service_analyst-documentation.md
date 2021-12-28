@@ -22,7 +22,7 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 * `<end_minute>` Integer. The last minute for which service will be represented. Note- many transit agencies schedule trips after midnight as occuring on the following day. For example, a trip leaving at 1:00 AM will have a departure time of 25:00:00. 
 
 Example:  
-`tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)`
+`service_tool = tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)`
 
 
   
