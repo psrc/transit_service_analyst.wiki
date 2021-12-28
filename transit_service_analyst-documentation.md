@@ -13,13 +13,16 @@ Tool Access:
 The entry point to the transit_service_analyst library is through the load_gtfs command:    
 `tsa.load_gtfs(<gtfs_dir>, <service_date>, <start_minute>, <end_minute>)`     
       
-* `<gtfs_dir>` The location of the GTFS files. 
+* `<gtfs_dir>` String. The location of the GTFS files. 
 
-* `<service_date>` The date in YYYYMMDD format that represents the service date of interest. The idea here is to pick a date that is typical of the service you wish to analyze. For example, we use a non holiday Tuesday in May to represent weekday spring service.   
+* `<service_date>` Integer. The date in YYYYMMDD format that represents the service date of interest. The idea here is to pick a date that is typical of the service you wish to analyze. For example, we use a non holiday Tuesday in May to represent weekday spring service.   
 
-* `<start_minute>` The minute of the first hour for which service will be represented.   
+* `<start_minute>` Integer. The first minute of the first hour for which service will be represented.    
 
-* `<end_minute>` The minute of the last hour for which service will be represented. Note- many transit agencies schedule trips after midnight as occuring on the following day. For example, a trip leaving at 1:00 AM will have a departure time of 25:00:00. 
+* `<end_minute>` Integer. The last minute for which service will be represented. Note- many transit agencies schedule trips after midnight as occuring on the following day. For example, a trip leaving at 1:00 AM will have a departure time of 25:00:00. 
+
+Example:  
+`tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)  
 
 
   
