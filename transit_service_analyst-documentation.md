@@ -9,7 +9,7 @@ Enter the following in a command prompt:
 This will install transit_service_analyst in your current python environment. You can visit the PyPI page here:  
 https://test.pypi.org/project/transit-service-analyst/0.1.0/
 ## Usage:
-Import:   
+**Import:**   
 `import transit_service_analyst as tsa`  
 
 Tool Access:   
