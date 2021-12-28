@@ -8,6 +8,7 @@ https://test.pypi.org/project/transit-service-analyst/0.1.0/
 ## Usage:
 Import:   
 `import transit_service_analyst as tsa`  
+
 Tool Access:   
 The entry point to the transit_service_analyst library is through the load_gtfs command:    
 `tsa.load_gtfs(<gtfs_dir>, <service_date>, <start_minute>, <end_minute>)`     
