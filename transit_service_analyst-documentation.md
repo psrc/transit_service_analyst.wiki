@@ -10,5 +10,8 @@ Import:
 `import transit_service_analyst as tsa`  
 Tool Access:   
 `tsa.load_gtfs(<gtfs_dir>, <service_date>, <start_minute>, <end_minute>)`   
-Access to the library is 
- is a command line tool to combine multiple gtfs feeds into a single feed/dataset. The main purpose of combine_gtfs_tools is to be able work from one GTFS feed when performing transit service analysis for a particular geographic location. The Puget Sound region, for example, has 7 different transit agencies and each publish their own GTFS feed. We (PSRC) use GTFS for lots of analytical, mapping and network modeling applications. For example, we may need to find all the transit stops in the region that have frequent service and then determine the population or number of jobs within a certain distance from those stops. We often rely on other python packages to do this work, but starting from one unified GTFS feed for the region makes this process a lot easier.   
+`load_gtfs` provides access to the library using the following paramters.  
+      
+* `<gtfs_dir>` The location of the GTFS files. 
+
+* `-s, --service_date` The date in YYYYMMDD format that represents the service the combined GTFS will represent. Each feed in the --gtfs_dir must have at least one service id that includes this date or the program will exit. The idea here is to pick a date that is typical of the service you wish to analyze. For example, we use a non holiday Tuesday in May to represent weekday spring service. Note, the output of this program will only include service for this date. The program must be run independently for each date of interest.  
