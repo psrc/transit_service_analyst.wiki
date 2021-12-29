@@ -9,6 +9,7 @@ Enter the following in a command prompt:
 This will install transit_service_analyst in your current python environment. You can visit the PyPI page here:  
 https://test.pypi.org/project/transit-service-analyst/0.1.0/
 ## Example:  
+import transit_service_analyst as tsa   
 service_tool = tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)   
 service_tool.get_total_trips_by_line().head()     
 |rep_trip_id|route_id|direction_id|total_trips|
