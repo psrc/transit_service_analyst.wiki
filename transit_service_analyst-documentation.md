@@ -32,12 +32,13 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 * `stops` - GTFS stops.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
 * `trips` - GTFS trips.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
 * `service_ids` - A list containing each service_id specific to service date, start_time & end_time.
-* `schedule_pattern_df` - A Pandas Data Frame containing a record for each unique rep_trip_id. Other columns are route_id, orig_trip_id, & shape_id.  
+* `schedule_pattern_df` - A Pandas DataFrame containing a record for each unique rep_trip_id. Other columns are route_id, orig_trip_id, & shape_id.  
 * `get_lines_gdf()` - Returns a Geopandas Pandas GeoDataFrame containing a record for each unique rep_trip_id. The geometry is from the shape_id used for this trip.
-* `get_line_stops_gdf()` - Returns a Geopandas Pandas GeoDataFrame containing a record for each stop for each rep_trip_id. The geometry is from stop_lat and stop_lon columns on the stops file. 
-* `get_tph_by_line()` - Returns a Geopandas Pandas GeoDataFrame containing the number of trips by hour for each unique rep_trip_id.
-* `get_tph_at_stops()` - Returns a Geopandas Pandas GeoDataFrame containing the number of trips by hour for each unique stop_id.
-* `get_service_hours_by_line()` - Returns a Geopandas Pandas GeoDataFrame containing the number of service hours by rep_trip_id.
+* `get_line_stops_gdf()` - Returns a GeoPandas GeoDataFrame containing a record for each stop for each rep_trip_id. The geometry is from stop_lat and stop_lon columns on the stops file. 
+* `get_tph_by_line()` - Returns a Pandas DataFrame containing the number of trips by hour for each unique rep_trip_id.
+* `get_tph_at_stops()` - Returns a Pandas DataFrame containing the number of trips by hour for each unique stop_id.
+* `get_service_hours_by_line()` - Returns a Pandas DataFrame containing the number of service hours by rep_trip_id.
+* `get_total_trips_by_line()` - Returns a Pandas DataFrame containing the total number of trips in specified time window by rep_trip_id.
 
 
 
