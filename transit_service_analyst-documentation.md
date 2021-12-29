@@ -43,9 +43,10 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 
 
 
-Example:  
+**Example**:  
 service_tool = tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)   
 service_tool.get_total_trips_by_line().head()     
 |rep_trip_id|route_id|direction_id|total_trips|
 |-----------|--------|------------|-----------|
 |          1| 001e912|           0|          9|
+|         15| 009f09a|           1|        121|
