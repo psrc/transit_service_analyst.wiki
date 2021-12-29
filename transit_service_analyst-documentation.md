@@ -11,7 +11,7 @@ https://test.pypi.org/project/transit-service-analyst/0.1.0/
 ## Example:  
 import transit_service_analyst as tsa   
 service_tool = tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)   
-service_tool.get_total_trips_by_line().head()     
+service_tool.get_total_trips_by_line().head(2)     
 |rep_trip_id|route_id|direction_id|total_trips|
 |-----------|--------|------------|-----------|
 |          1| 001e912|           0|          9|
