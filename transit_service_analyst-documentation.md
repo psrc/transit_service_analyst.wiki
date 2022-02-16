@@ -5,7 +5,7 @@ The GTFS specification does not have an explicit way to identify unique service 
 
 ## Installation
 Enter the following in a command prompt:  
-`pip install -i https://test.pypi.org/simple/ transit-service-analyst`  
+`pip install -i https://pypi.org/project/transit-service-analyst/`  
 This will install transit_service_analyst in your current python environment. You can visit the PyPI page here:  
 https://test.pypi.org/project/transit-service-analyst/
 ## Example:  
