@@ -10,7 +10,7 @@ This will install transit_service_analyst in your current python environment. Yo
 https://test.pypi.org/project/transit-service-analyst/
 ## Example:  
 import transit_service_analyst as tsa   
-service_tool = tsa.load_gtfs('c:/gtfs_folder', 20210914, 0, 1680)   
+service_tool = tsa.load_gtfs('c:/gtfs_folder', 20210914)   
 service_tool.get_total_trips_by_line().head(2)     
 |rep_trip_id|route_id|direction_id|total_trips|
 |-----------|--------|------------|-----------|
