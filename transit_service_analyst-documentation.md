@@ -25,7 +25,7 @@ service_tool.get_total_trips_by_line().head(2)
 
 **Tool Access**:   
 The entry point to the transit_service_analyst library is through the load_gtfs command:    
-`tsa.load_gtfs(<gtfs_dir>, <service_date>, <start_minute>, <end_minute>)`     
+`tsa.load_gtfs(<gtfs_dir>, <service_date>)`     
       
 * `<gtfs_dir>` String. The location of the GTFS files. 
 
@@ -37,11 +37,11 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 
 **Tool Properties & Methods**   
 * `calendar` - GTFS calendar.txt as a Pandas DataFrame. 
-* `routes` - GTFS routes.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included. 
-* `shapes` - GTFS shapes.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
-* `stop_times` - GTFS stop_times.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
-* `stops` - GTFS stops.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
-* `trips` - GTFS trips.txt as a Pandas DataFrame. Only records specific to service date, start_time & end_time included.
+* `routes` - GTFS routes.txt as a Pandas DataFrame. Only records specific to service date are included. 
+* `shapes` - GTFS shapes.txt as a Pandas DataFrame. Only records specific to service date are included.
+* `stop_times` - GTFS stop_times.txt as a Pandas DataFrame. Only records specific to service date are included.
+* `stops` - GTFS stops.txt as a Pandas DataFrame. Only records specific to service date are included.
+* `trips` - GTFS trips.txt as a Pandas DataFrame. Only records specific to service date are included.
 * `service_ids` - A list containing each service_id specific to service date, start_time & end_time.
 * `schedule_pattern_df` - A Pandas DataFrame containing a record for each unique rep_trip_id. Other columns are route_id, orig_trip_id, & shape_id.  
 * `get_lines_gdf()` - Returns a Geopandas GeoDataFrame containing a record for each unique rep_trip_id. The geometry is from the shape_id used for this trip.
@@ -49,7 +49,7 @@ The entry point to the transit_service_analyst library is through the load_gtfs 
 * `get_tph_by_line()` - Returns a Pandas DataFrame containing the number of trips by hour for each unique rep_trip_id.
 * `get_tph_at_stops()` - Returns a Pandas DataFrame containing the number of trips by hour for each unique stop_id.
 * `get_service_hours_by_line()` - Returns a Pandas DataFrame containing the number of service hours by rep_trip_id.
-* `get_total_trips_by_line()` - Returns a Pandas DataFrame containing the total number of trips in specified time window by rep_trip_id.
+* `get_total_trips_by_line()` - Returns a Pandas DataFrame containing the total number of trips by rep_trip_id.
 
 
 
